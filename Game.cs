@@ -57,7 +57,7 @@
         if ((player == 1 && (computer == 2 || computer == 4)) ||
             (player == 2 && (computer == 3 || computer == 4)) ||
             (player == 3 && (computer == 1 || computer == 5)) ||
-            (player == 4 && (computer == 3 || computer == 4)) ||
+            (player == 4 && (computer == 3 || computer == 5)) ||
             (player == 5 && (computer == 1 || computer == 2)))
             return "Ты победил! ＼(*w*)／＼(*w*)／＼(*w*)／";
 
